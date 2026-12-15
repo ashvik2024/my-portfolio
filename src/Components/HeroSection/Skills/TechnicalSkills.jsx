@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAws } from "@fortawesome/free-brands-svg-icons";
-import { faCloudArrowUp, faCode, faDatabase, faDiagramProject, faLayerGroup, faServer, faToolbox } from "@fortawesome/free-solid-svg-icons";
+import { faCloudArrowUp, faCode, faDatabase, faDiagramProject, faLayerGroup, faRobot, faServer, faToolbox } from "@fortawesome/free-solid-svg-icons";
 import { SiDocker, SiExpress, SiGit, SiGithub, SiGithubactions, SiJavascript, SiLinux, SiMongodb, SiMongoose, SiNextdotjs, SiNginx, SiNodedotjs, SiPostgresql, SiPostman, SiPrisma, SiReact, SiTypescript } from "react-icons/si";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -61,6 +61,7 @@ const groups = [
   { title: "Cloud & DevOps", icon: faCloudArrowUp, skills: ["AWS EC2", "Docker", "Nginx", "CI/CD", "Linux"] },
   { title: "Architecture", icon: faDiagramProject, skills: ["Multi-Tenant SaaS", "Database Design", "System Architecture"] },
   { title: "Tools", icon: faToolbox, skills: ["Git", "GitHub", "Postman"] },
+  { title: "AI-assisted development", icon: faRobot, skills: ["Claude Code", "OpenAI Codex"] },
 ];
 
 const TechnicalSkills = () => {
