@@ -30,11 +30,31 @@ const projects = [
   {
     title: "Gharr Se",
     type: "Food Subscription Platform",
-    description: "Fresh home-cooked vegetarian tiffin plans with trial meals, flexible skips, and delivery availability across South Delhi.",
+    description: "A meal subscription and delivery platform for customers across South Delhi and Noida.",
+    details: [
+      "Role-based dashboards for customers, administrators, vendors, and delivery partners.",
+      "Serves 10–15 users per month, with 3–4 monthly subscribers.",
+      "Works with 5 active vendors and serves 5+ PIN codes.",
+      "Generates approximately ₹20–30K in monthly revenue.",
+    ],
     stack: ["Next.js", "Subscriptions", "Payments", "Responsive UI"],
-    url: "https://www.gharrse.food/",
+    url: "https://gharrse.food/",
     image: "/projects/gharrse.png",
     tone: "coral",
+  },
+  {
+    title: "Evnthe",
+    type: "Event workforce platform",
+    description: "A platform connecting event organizers with event workers and volunteers.",
+    details: [
+      "Role-specific workflows for organizers, workers and volunteers, and platform administrators.",
+      "Reached 500 registered volunteers within two weeks.",
+      "Has 100+ daily active users.",
+    ],
+    stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "AWS"],
+    url: "https://evnthe.com/",
+    image: "/projects/evnthe.webp",
+    tone: "neutral",
   },
   {
     title: "ProSca QMS",
@@ -126,6 +146,7 @@ const ProjectShowcase = () => {
               <p>{project.type}</p>
               <h3>{project.title}</h3>
               <p>{project.description}</p>
+              {project.details && <ul className="project-details">{project.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>}
               <div>
                 {project.stack.map((item) => {
                   const [Logo, color] = projectTech[item] || [];

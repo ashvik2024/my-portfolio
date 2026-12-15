@@ -83,6 +83,9 @@ button { font:inherit; color:inherit; background:transparent; }
 .project-copy>p:first-child { margin:0 0 8px; color:var(--accent); font:500 11px "DM Mono",monospace; text-transform:uppercase; letter-spacing:.1em; }
 .project-copy h3 { margin:0; font-size:32px; letter-spacing:-.04em; }
 .project-copy>p:nth-child(3) { margin:14px 0 22px; max-width:600px; color:var(--muted); line-height:1.6; }
+.project-details { margin:0 0 20px; padding:0; display:grid; gap:8px; list-style:none; }
+.project-details li { position:relative; padding-left:16px; color:var(--muted); font-size:13px; line-height:1.5; }
+.project-details li::before { content:"•"; position:absolute; left:0; color:var(--accent); }
 .project-copy>div { display:flex; flex-wrap:wrap; gap:7px; }
 .project-copy span { padding:6px 9px; display:inline-flex; align-items:center; gap:6px; border:1px solid var(--line); font:500 11px "DM Mono",monospace; }
 .project-copy>div span svg { width:15px; height:15px; padding:1px; flex:0 0 15px; border-radius:2px; background:#fff; }
