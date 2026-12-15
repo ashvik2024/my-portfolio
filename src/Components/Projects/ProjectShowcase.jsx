@@ -48,8 +48,8 @@ const projects = [
     description: "A platform connecting event organizers with event workers and volunteers.",
     details: [
       "Role-specific workflows for organizers, workers and volunteers, and platform administrators.",
-      "Reached 500 registered volunteers within two weeks.",
-      "Has 100+ daily active users.",
+      "Registered 500 volunteers within two weeks of launch.",
+      "Serves 100+ daily active users.",
     ],
     stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "AWS"],
     url: "https://evnthe.com/",
